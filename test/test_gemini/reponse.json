@@ -1,0 +1,80 @@
+{
+  "job_id": "d4ac23a5-ff77-49a3-8d39-00a59bd0a488",
+  "status": "success",
+  "data": {
+    "detected_headline": "Data Engineer / Développeur Fullstack",
+    "detected_summary": "Data Engineer et développeur Full Stack, fort d'une expérience de plus de 5 ans dont 3 en tant que Lead Backend, actuellement en fin de formation en Data & IA et à la quête d'un stage de fin d'étude et plus. Profil hybride unique alliant expertise en ingénierie des données (architecture AWS : RDS→Glue→S3→Redshift, pipelines ETL automatisés, tableaux de bord Power BI).",
+    "detected_skills": [
+      "Python",
+      "Java",
+      "Kotlin",
+      "C#",
+      "Spring Boot",
+      "Architecture backend",
+      "API REST",
+      "JavaScript",
+      "TypeScript",
+      "React.js",
+      "Angular.js",
+      "Redis",
+      "Next.js",
+      "Power BI",
+      "AWS",
+      "RDS",
+      "Glue",
+      "S3",
+      "Redshift",
+      "ETL",
+      "NoSQL",
+      "SQL",
+      "Spring Data JPA",
+      "Hibernate",
+      "PostgreSQL",
+      "Spring Security",
+      "OAuth2",
+      "JWT",
+      "Spring Kafka",
+      "Elasticsearch",
+      "Docker"
+    ],
+    "detected_languages": [
+      "Français:NATIVE"
+    ],
+    "detected_certifications": [],
+    "confidence_score": 0.95,
+    "experiences": [
+      {
+        "company": "NJNOOS Energies",
+        "title": "Développeur Data",
+        "start_date": "2025-02",
+        "end_date": null,
+        "is_current": true,
+        "description": "Conception de pipelines automatisés pour traitement de flux multicanaux et modélisation de données métier\nMigration et optimisation de bases de données NoSQL vers SQL\nMaintenance applicative\nDéveloppement d'une plateforme de vente de carburant avec Next.js"
+      },
+      {
+        "company": "CONNECT TECHNOLOGY",
+        "title": "Développeur Fullstack / Lead Technique",
+        "start_date": "2022-10",
+        "end_date": "2025-02",
+        "is_current": false,
+        "description": "Conception et développement en Spring Boot Java d’un agrégateur de paiement\nEncadrement technique et mise en place de bonnes pratiques de développement\nDéveloppement de couches métier avec Spring Data JPA et Hibernate sur bases PostgreSQL\nMise en place de la sécurité avec Spring Security et OAuth2/JWT\nIntégration de messaging asynchrone avec Spring Kafka\nDéveloppement de services de gestion de catalogue produits avec Elasticsearch\nConteneurisation avec Docker et intégration de…"
+      }
+    ],
+    "educations": [
+      {
+        "institution": "NEXA DIGITAL SCHOOL",
+        "degree": "Master en Informatique",
+        "field_of_study": "Data Science",
+        "graduation_year": "2026"
+      },
+      {
+        "institution": "Faculté des sciences de l’université de Dschang",
+        "degree": "Master en Physique",
+        "field_of_study": "Mécanique et Énergie",
+        "graduation_year": "2026"
+      }
+    ]
+  },
+  "error": null,
+  "processed_at": "2026-06-07T23:50:52.186560Z"
+}

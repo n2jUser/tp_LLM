@@ -1,0 +1,76 @@
+x-app-base: &app-base
+  build: .
+  restart: unless-stopped
+  env_file: .env
+  volumes:
+    - ./models:/app/models:ro
+  networks:         
+    - extract
+  depends_on:
+    redis:
+      condition: service_healthy
+
+services:
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: >
+      redis-server
+      --appendonly yes
+      --appendfsync everysec
+      --maxmemory 512mb
+      --maxmemory-policy allkeys-lru
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    expose:
+      - "6379"
+    networks:       
+      - extract
+
+  api:
+    <<: *app-base
+    command: >
+      uvicorn app.main:app
+      --host 0.0.0.0
+      --port 8080
+      --workers 2
+      --log-level info
+    environment:
+      - CV_PARSER_GEMINI_API_KEY=${CV_PARSER_GEMINI_API_KEY}
+    ports:
+      - "9082:8080"
+    deploy:
+      resources:
+        limits:
+          memory: 1g 
+
+  worker:
+    <<: *app-base
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1
+    command: >
+      celery -A app.worker.celery_app worker
+      --loglevel=info
+      --concurrency=1
+      --pool=solo
+      --queues=cv_parse_jobs
+    environment:
+      - CV_PARSER_GEMINI_API_KEY=${CV_PARSER_GEMINI_API_KEY}
+    deploy:
+      resources:
+        limits:
+          memory: 4g
+
+volumes:
+  redis_data:
+
+networks:
+  extract:
+    driver: bridge

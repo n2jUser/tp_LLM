@@ -1,0 +1,58 @@
+{
+  "status": "success",
+  "data": {
+    "detected_headline": "Junior JIPMO",
+    "detected_summary": null,
+    "detected_skills": [
+      "Python",
+      "Java",
+      "Kotlin",
+      "Spring Boot",
+      "Architecture backend"
+    ],
+    "detected_languages": [
+      "French:Native",
+      "C#",
+      "JavaScript",
+      "TypeScript",
+      "React.js",
+      "Angular.js",
+      "Redis",
+      "Next.js",
+      "Spring Security",
+      "OAuth2/JWT",
+      "Docker"
+    ],
+    "detected_certifications": [
+      "Master in Computer Science - Data Science",
+      "Master in Physics - Mechanics and Energy"
+    ],
+    "confidence_score": 0.5,
+    "experiences": [
+      {
+        "company": "NJNOOS Energies",
+        "title": "Développeur Data",
+        "start_date": "2025-02",
+        "end_date": null,
+        "is_current": false,
+        "description": "Conception de pipelines automatisés pour traitement de flux, migration et optimisation de bases de données NoSQL vers SQL, maintenance applicative, développement d'une plateforme de vente de carburant avec Next.js."
+      }
+    ],
+    "educations": [
+      {
+        "institution": "NEXA DIGITAL SCHOOL",
+        "degree": "Master in Computer Science - Data Science",
+        "field_of_study": null,
+        "graduation_year": "2026"
+      },
+      {
+        "institution": "Faculté des sciences de l’université de Dschang",
+        "degree": "Master in Physics - Mechanics and Energy",
+        "field_of_study": null,
+        "graduation_year": "2026"
+      }
+    ]
+  },
+  "error": null,
+  "processed_at": "2026-06-08T00:18:02.444655Z"
+}
